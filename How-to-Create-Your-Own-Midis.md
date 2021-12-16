@@ -82,7 +82,7 @@ Midi normalizing is a feature that will try to fix any Wii Music midi problems a
 
 You can enable this option in the settings under `General/Song Editor`
 
-# The difference Between Song and Score files
+# The difference between Song and Score files
 
 All of the songs in Wii Music are made up of 2 midi files, a song and a score.
 
