@@ -1,8 +1,19 @@
-# Rules of Song Making:
+# How to design midis
+## Rules of song making
 * No overlapping notes, unless they start at the same time in the case of a chord
-* Tempo must be the same throughout the song
+  * Technically you can do this, it will just stop all other notes that are playing at the moment
 * Time signature can't change
+  * Again you can technically do this, Wii Music just won't recognize the new time signature
+* Tempo must be the same throughout the song
 * You need at least 2 tracks or else the Midi converter will crash
+
+## Tracks
+**Track 1:** Melody
+**Track 2:** Harmony
+**Track 3:** Chords
+**Track 4:** Bass
+**Track 5:** Percussion 1
+**Track 6:** Percussion 2
 
 # Midi Editors:
 Not all programs export midis in a way Wii Music can understand. These are the programs I know export midis correctly.
