@@ -15,6 +15,17 @@
 * **Track 5:** Percussion 1
 * **Track 6:** Percussion 2
 
+## Custom Percussion
+* Custom percussion can be started and stopped by placing a note with a pitch value of `126`
+* You can add a percussion note by placing a note with the pitch value of `120`
+  * Although most note pitches trigger a percussion note, for some reason Nintendo uses that pitch
+
+## Handbell Harmony
+Handbell Harmony songs are very tedious to replace, so don't expect them to work 100%
+
+1. Create 16 separate tracks (or 5 if you know how to edit RSEQ files) in a midi editor of your choice. If you use FL Studio you will need to know how to edit RSEQ files.
+  1b. Only use the 1st, 13th, 14th, 15th and 16th track (again, if you plan on editing the rseq, just use 5 tracks)
+
 # Midi Editors:
 Not all programs export midis in a way Wii Music can understand. These are the programs I know export midis correctly.
 
