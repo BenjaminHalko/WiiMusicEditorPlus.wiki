@@ -1,5 +1,5 @@
-# How to design midis
-## Rules of song making
+# How to Design Midis
+## Rules of Song Making
 * No overlapping notes, unless they start at the same time in the case of a chord
   * Technically you can do this, it will just stop all other notes that are playing at the moment
 * Time signature can't change
