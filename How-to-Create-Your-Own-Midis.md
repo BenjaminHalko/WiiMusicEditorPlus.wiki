@@ -5,7 +5,7 @@
 * Time signature can't change
   * Again you can technically do this, Wii Music just won't recognize the new time signature
 * Tempo must be the same throughout the song
-* You need at least 2 tracks or else the Midi converter will crash
+* You need at least 2 tracks or else the midi converter will crash
 
 ## Tracks
 * **Track 1:** Melody
