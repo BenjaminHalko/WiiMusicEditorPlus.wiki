@@ -8,12 +8,12 @@
 * You need at least 2 tracks or else the Midi converter will crash
 
 ## Tracks
-**Track 1:** Melody
-**Track 2:** Harmony
-**Track 3:** Chords
-**Track 4:** Bass
-**Track 5:** Percussion 1
-**Track 6:** Percussion 2
+* **Track 1:** Melody
+* **Track 2:** Harmony
+* **Track 3:** Chords
+* **Track 4:** Bass
+* **Track 5:** Percussion 1
+* **Track 6:** Percussion 2
 
 # Midi Editors:
 Not all programs export midis in a way Wii Music can understand. These are the programs I know export midis correctly.
