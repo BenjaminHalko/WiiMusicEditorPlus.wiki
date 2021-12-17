@@ -1,7 +1,7 @@
 # How to Design Midis
 ## Rules of Song Making
 * No overlapping notes, unless they start at the same time in the case of a chord
-  * Technically you can do this, it will just stop all other notes that are playing at the moment
+  * You technically don't have to follow this rule, it will just stop all other notes that are playing at the moment
 * Time signature can't change
   * Again you can technically do this, Wii Music just won't recognize the new time signature
 * Tempo must be the same throughout the song
