@@ -17,7 +17,7 @@
 
 ## Custom Percussion
 * Custom percussion can be started and stopped by placing a note with a pitch value of `126`
-* You can add a percussion note by placing a note with the pitch value of `120`
+* You can add a percussion note by placing a note with a pitch value of `120`
   * Although most note pitches trigger a percussion note, for some reason Nintendo uses that pitch
 
 ## Handbell Harmony
