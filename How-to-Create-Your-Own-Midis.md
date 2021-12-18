@@ -7,7 +7,9 @@
 * Tempo must be the same throughout the song
 * You need at least 2 tracks or else the midi converter will crash
 
-## Tracks
+## Regular Songs
+
+### Tracks
 * **Track 1:** Melody
 * **Track 2:** Harmony
 * **Track 3:** Chords
@@ -15,7 +17,7 @@
 * **Track 5:** Percussion 1
 * **Track 6:** Percussion 2
 
-## Custom Percussion
+### Custom Percussion
 * Custom percussion can be started and stopped by placing a note with a pitch value of `126`
 * You can add a percussion note by placing a note with a pitch value of `120`
   * Although most note pitches trigger a percussion note, for some reason Nintendo uses that pitch
