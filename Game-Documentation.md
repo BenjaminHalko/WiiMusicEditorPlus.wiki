@@ -171,7 +171,7 @@ the abundance of the instruments id (in this case, `0C`) will be a giveaway to w
 
 `5A7EAC` **-- Stage Segmentation(s) (again, not much is known about this)**
 
-# Brseq Swapping
+## Brseq Swapping
 
 `0x59C56E + 0xBC * song number` -- Offset in the Main.dol
   * ex. The offset of Super Mario Bros. (song number 0x2D) would be `0x59C56E + 0xBC * 0x2D` which would equal to `0x59E67A`
