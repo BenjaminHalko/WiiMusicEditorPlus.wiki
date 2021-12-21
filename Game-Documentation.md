@@ -1,3 +1,7 @@
+# Brsar Documentation
+
+[http://wiki.tockdom.com/wiki/BRSAR_(File_Format)](http://wiki.tockdom.com/wiki/BRSAR_(File_Format))
+
 # Instrument Bytes
 ```
 00 Piano
@@ -166,3 +170,12 @@ For example, here's the rapper's segment:
 the abundance of the instruments id (in this case, `0C`) will be a giveaway to which instrument segment it is)
 
 `5A7EAC` **-- Stage Segmentation(s) (again, not much is known about this)**
+
+# Brseq Swapping
+
+`0x59C56E + 0xBC * song number` -- Offset
+  * ex. The offset of Super Mario Bros. (song number 0x2D) would be `0x59C56E + 0xBC * 0x2D` which would equal to `0x59E67A`
+
+At the offset you should see something like `01AF 0000 01B0` which stands for `SongID 0000 ScoreID`
+
+Switch the `SongID` and the `ScoreID` to switch the brseqs
