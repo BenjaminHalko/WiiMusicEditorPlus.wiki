@@ -1,5 +1,7 @@
 # Brsar Documentation
 
+I found this very useful when making the editor so I thought I should put it here.
+
 [http://wiki.tockdom.com/wiki/BRSAR_(File_Format)](http://wiki.tockdom.com/wiki/BRSAR_(File_Format))
 
 # Instrument Bytes
