@@ -173,7 +173,7 @@ the abundance of the instruments id (in this case, `0C`) will be a giveaway to w
 
 # Brseq Swapping
 
-`0x59C56E + 0xBC * song number` -- Offset
+`0x59C56E + 0xBC * song number` -- Offset in the Main.dol
   * ex. The offset of Super Mario Bros. (song number 0x2D) would be `0x59C56E + 0xBC * 0x2D` which would equal to `0x59E67A`
 
 At the offset you should see something like `01AF 0000 01B0` which stands for `SongID 0000 ScoreID`
