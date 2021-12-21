@@ -179,3 +179,56 @@ the abundance of the instruments id (in this case, `0C`) will be a giveaway to w
 At the offset you should see something like `01AF 0000 01B0` which stands for `SongID 0000 ScoreID`
 
 Switch the `SongID` and the `ScoreID` to switch the brseqs
+
+# Wii Music Crashing Reasons
+
+Game crashes as the main menu loads
+* You have an external save file that got corrupted. Delete the save file, then restart the game.
+
+Game crashes as soon as you choose the rapper instrument / game crashes as you load the tutorial / load instrument improv
+* The song doesn't have a proper SONG file. Check out the custom song tutorial (coming soon) to see how to make a proper SONG file
+
+Game crashes when you load a stage
+* The stage is too big (file size) for the game
+* The model isn't optimized (not tested)
+
+Game crashes as you load a specific custom style
+* The style patch has a messed up offset
+* The style patch contains an unreadable instrument byte
+
+Game crashes after you edit the MusicStatic common.carc file
+* You can't directly edit the MusicStatic by using BrawlCrate. You have to edit the files externally, and then reimport it using Wexo's Toolbox or SZS Explorer
+
+# Rapper Crash Fix
+
+US:
+```
+043B0BBB 881C0090
+043B0BBF 7C090000
+043B0BC3 4081FFBC
+043B0BC7 881C00D6
+```
+
+Europe:
+```
+043B0CCF 881C0090
+043B0CD3 7C090000
+043B0BC3 4081FFBC
+043B0CD7 881C00D6
+```
+
+Japan:
+```
+043AE47F 881C0090
+043AE483 7C090000
+043AE487 4081FFBC
+043AE48B 881C00D6
+```
+
+Korea:
+```
+0429CE7B 881C0090
+0429CE7F 7C090000
+0429CE83 4081FFBC
+0429CE87 881C00D6
+```
