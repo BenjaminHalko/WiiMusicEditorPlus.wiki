@@ -2,8 +2,6 @@
 
 [http://wiki.tockdom.com/wiki/BRSAR_(File_Format)](http://wiki.tockdom.com/wiki/BRSAR_(File_Format))
 
-Info Section: `0x15560`
-
 # Instrument Bytes
 ```
 00 Piano
