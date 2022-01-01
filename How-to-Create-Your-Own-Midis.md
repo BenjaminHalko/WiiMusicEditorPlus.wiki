@@ -67,7 +67,7 @@ opentrack 15, SMF_X_Track_7
 
 9. Save the RSEQ, and use the editor to patch it into Wii Music.
 
-# Midi Editors:
+# Midi Editors
 Not all programs export midis in a way Wii Music can understand. These are the programs I know export midis correctly.
 
 Although if you want, you can use any program then just import the midi into any supported program and hit save.
