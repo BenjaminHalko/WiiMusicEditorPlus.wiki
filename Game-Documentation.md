@@ -171,14 +171,27 @@ the abundance of the instruments id (in this case, `0C`) will be a giveaway to w
 
 `5A7EAC` **-- Stage Segmentation(s) (again, not much is known about this)**
 
-## Brseq Swapping
+## Song Segment
 
-`0x59C56E + 0xBC * song number` -- Offset in the Main.dol
-  * ex. The offset of Super Mario Bros. (song number 0x2D) would be `0x59C56E + 0xBC * 0x2D` which would equal to `0x59E67A`
+`0x59C520 + 0xBC * song number` -- Offset in the Main.dol
 
-At the offset you should see something like `01AF 0000 01B0` which stands for `SongID 0000 ScoreID`
+`0x00` -- song number + `0xC8`
 
-Switch the `SongID` and the `ScoreID` to switch the brseqs
+`0x24` -- Time Signature
+
+`0x28` -- Length
+
+`0x2C` -- Tempo
+
+`0x30` -- Always seems to be `00000000`
+
+`0x34` -- Always seems to be `01000000`
+
+`0x4C`/`0x50` -- Song and Score
+
+`0x54` to `0x58` -- Always seems to be `0000010001010000`
+
+`0x7C`-- Always seems to be `000003E7`
 
 # Wii Music Crashing Reasons
 
