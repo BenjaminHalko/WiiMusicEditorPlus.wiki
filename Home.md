@@ -1,1 +1,1 @@
-Welcome to the WiiMusicEditorPlus wiki!
+![](https://github.com/BenjaminHalko/WiiMusicEditorPlus/raw/main/Screenshots/Logo%20Line.png)
