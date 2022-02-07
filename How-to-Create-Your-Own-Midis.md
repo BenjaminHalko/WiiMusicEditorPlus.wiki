@@ -22,6 +22,10 @@
 * You can add a percussion note by placing a note with a pitch value of `120`
   * Although most note pitches trigger a percussion note, for some reason Nintendo uses that pitch
 
+## Orchestra
+* Make a 16 track midi
+  * Instruments in Orchestra are based on instruments used in the midi, not track position like regular songs
+
 ## Handbell Harmony
 **Handbell Harmony songs are very tedious to replace, so don't expect them to work 100%**
 
