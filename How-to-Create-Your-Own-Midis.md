@@ -84,7 +84,7 @@ Although if you want, you can use any program then just import the midi into any
 
 Midi normalizing is a feature that will try to fix any Wii Music midi problems automatically, which could remove the need to use a supported midi editor.
 
-You can enable this option in the settings under `General/Song Editor`
+You can enable this option in the settings under `Editor/Song Editor/Normalize Midi`
 
 # The difference between Song and Score files
 
@@ -96,4 +96,4 @@ All of the songs in Wii Music are made up of 2 midi files, a song and a score.
 
 When replacing songs, you might have heard high pitched squeaking sounds. This is caused when there are no filler notes in the song file.
 
-By default, the editor will replace the song and the score file with the same midi, but you can enable loading them separately in the settings under `General/Song Editor`
+By default, the editor will replace the song and the score file with the same midi, but you can enable loading them separately in the settings under `General/Song Editor/Replace Song and Score separately`
