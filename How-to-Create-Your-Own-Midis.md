@@ -96,4 +96,4 @@ All of the songs in Wii Music are made up of 2 midi files, a song and a score.
 
 When replacing songs, you might have heard high pitched squeaking sounds. This is caused when there are no filler notes in the song file.
 
-By default, the editor will replace the song and the score file with the same midi, but you can enable loading them separately in the settings under `General/Song Editor/Replace Song and Score separately`
+By default, the editor will replace the song and the score file with the same midi, but you can enable loading them separately in the settings under `Editor/Song Editor/Replace Song and Score separately`
