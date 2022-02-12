@@ -25,6 +25,7 @@
 ## Orchestra
 * Make a 16 track midi
   * Instruments in Orchestra are based on instruments used in the midi, not track position like regular songs
+* If track 1 has tempo data only, the track under it won't play
 
 ## Handbell Harmony
 **Handbell Harmony songs are very tedious to replace, so don't expect them to work 100%**
