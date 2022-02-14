@@ -3,6 +3,7 @@
 # FAQ
 ### Can you play on a Wii/Wii U?
 * Yep! You can either export as a Riivolution mod or pack the rom as a .wbfs or .iso
+* You need a modded Wii/vWii. Please follow wii.guide or wiiu.hacks.guide for a tutorial.
 ### How do you make songs?
 * Try the [song making guide](https://github.com/BenjaminHalko/WiiMusicEditorPlus/wiki/How-to-Create-Your-Own-Midis)
 ### Which editor do I use?
