@@ -9,3 +9,5 @@
 ### Which editor do I use?
 * I use Musescore, but once I export a midi from Musescore and take it into MidiEditor and just hit save because Musescore exports Midis weirdly
   * See the section on [midi editors](https://github.com/BenjaminHalko/WiiMusicEditorPlus/wiki/How-to-Create-Your-Own-Midis#orchestra) for more info
+### Unauthorized Developer Message on macOS.
+Run `sudo spctl --master-disable` in the terminal to remove that message
