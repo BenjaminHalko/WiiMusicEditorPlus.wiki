@@ -18,7 +18,7 @@
 * **Track 6:** Percussion 2
 
 ### Custom Percussion
-* Custom percussion can be started and stopped by placing a note with a pitch value of `126` on a percussion track
+* Custom percussion can be started and stopped by placing a note with a pitch value of `126` and a velocity of `1` on a percussion track
 * You can add a percussion note by placing a note with a pitch value of `120`
   * Although most note pitches trigger a percussion note, for some reason Nintendo uses that pitch
 
